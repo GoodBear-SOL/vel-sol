@@ -11,8 +11,8 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: APP_NAME },
-      { name: "description", content: "Velora — an original dark-fantasy world of Kin. Explore, collect, and step into the Hollow." },
-      { name: "theme-color", content: "#0c1210" },
+      { name: "description", content: "Velora — a soft little world of cute Kin. Collect, play, and keep your favorites." },
+      { name: "theme-color", content: "#FFF9F5" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },

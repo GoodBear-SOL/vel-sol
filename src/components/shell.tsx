@@ -4,8 +4,8 @@ import type { ReactNode } from "react";
 const LINKS = [
   { to: "/", label: "Home" },
   { to: "/play", label: "Play" },
-  { to: "/market", label: "Exchange" },
-  { to: "/collection", label: "Kin" },
+  { to: "/market", label: "Collection" },
+  { to: "/collection", label: "My Kin" },
   { to: "/rankings", label: "Boards" },
   { to: "/profile", label: "Profile" },
 ] as const;
@@ -41,7 +41,7 @@ export function Shell({ children }: { children: ReactNode }) {
       <main>{children}</main>
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>Velora · Hollow March. Original world. Sample Kin are not on-chain.</p>
+          <p>Velora · a soft little world of Kin. Sample creatures are not on-chain.</p>
           <div className="flex gap-4">
             <span>Journal</span>
             <span>Field notes</span>

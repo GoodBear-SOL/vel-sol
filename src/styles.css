@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 @theme {
-  --color-bg: #0c1210;
-  --color-surface: #15201b;
-  --color-surface-2: #1c2b24;
-  --color-fg: #e7f0e4;
-  --color-muted: #8fa396;
-  --color-gold: #d4a24c;
-  --color-gold-2: #f0d7a2;
-  --color-line: #2c4036;
+  --color-bg: #FFF9F5;
+  --color-surface: #FFFFFF;
+  --color-surface-2: #FFF0F5;
+  --color-fg: #3D2C4A;
+  --color-muted: #9B8AA8;
+  --color-gold: #F4A4B8;
+  --color-gold-2: #E879A0;
+  --color-line: #F5D0E0;
   --font-display: "Fraunces", Georgia, serif;
   --font-sans: "Outfit", system-ui, sans-serif;
-  --radius: 1rem;
+  --radius: 1.25rem;
 }
 
 @layer base {
@@ -25,7 +25,7 @@
   }
   button:not(:disabled),
   [role="button"]:not(:disabled) { cursor: pointer; }
-  ::selection { background: color-mix(in oklab, var(--color-gold) 40%, transparent); }
+  ::selection { background: color-mix(in oklab, var(--color-gold) 45%, transparent); }
 }
 
 @media (prefers-reduced-motion: reduce) {
