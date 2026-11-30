@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; padding: 0; width: 1200px; height: 630px; overflow: hidden; background: #0C1210; }
+  .lockup {
+    position: absolute;
+    left: 0; right: 0;
+    top: 208px;
+    text-align: center;
+    z-index: 4;
+  }
+  h1 {
+    margin: 0;
+    font-family: "Liberation Serif", "FreeSerif", serif;
+    font-weight: 700;
+    font-size: 128px;
+    line-height: 0.92;
+    letter-spacing: 0.2em;
+    text-indent: 0.2em;
+    background: linear-gradient(180deg, #FFF6D8 0%, #F0D48A 38%, #C9963A 72%, #8C5E22 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    filter: drop-shadow(0 8px 18px rgba(0,0,0,0.85));
+  }
+  .rule {
+    width: 280px;
+    height: 1px;
+    margin: 16px auto 0;
+    background: linear-gradient(90deg, transparent, #E4BE6A 20%, #F6E2A6 50%, #E4BE6A 80%, transparent);
+  }
+  .sub {
+    margin-top: 14px;
+    font-family: "Liberation Serif", "FreeSerif", serif;
+    font-style: italic;
+    font-size: 32px;
+    letter-spacing: 0.34em;
+    text-indent: 0.34em;
+    color: #E8D097;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.9);
+  }
+</style>
+</head>
+<body>
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070A09"/>
+      <stop offset="0.55" stop-color="#0C1210"/>
+      <stop offset="0.82" stop-color="#163228"/>
+      <stop offset="1" stop-color="#0E1C16"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="28%" cy="32%" r="42%">
+      <stop offset="0" stop-color="#E8C56A" stop-opacity="0.28"/>
+      <stop offset="0.45" stop-color="#C9963A" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#0C1210" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="vignette" cx="50%" cy="46%" r="68%">
+      <stop offset="0" stop-color="#0C1210" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#0C1210" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#050807" stop-opacity="0.82"/>
+    </radialGradient>
+    <radialGradient id="titleVeil" cx="50%" cy="42%" r="38%">
+      <stop offset="0" stop-color="#0C1210" stop-opacity="0.55"/>
+      <stop offset="0.7" stop-color="#0C1210" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#0C1210" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8E7B0"/>
+      <stop offset="0.45" stop-color="#E4BE6A"/>
+      <stop offset="1" stop-color="#A9782E"/>
+    </linearGradient>
+    <filter id="moss" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="7"/>
+      <feColorMatrix type="matrix" values="
+        0 0 0 0 0.05
+        0 0 0 0 0.12
+        0 0 0 0 0.08
+        0 0 0 0.35 0"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <mask id="crescent">
+      <rect width="1200" height="630" fill="#000"/>
+      <circle cx="250" cy="210" r="168" fill="#fff"/>
+      <circle cx="338" cy="198" r="132" fill="#000"/>
+    </mask>
+    <mask id="kinC">
+      <rect width="1200" height="630" fill="#000"/>
+      <circle cx="1010" cy="470" r="62" fill="#fff"/>
+      <circle cx="1044" cy="462" r="46" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#sky)"/>
+  <rect width="1200" height="630" fill="url(#moonGlow)"/>
+
+  <!-- stars -->
+  <g fill="#F6E2A6">
+    <circle cx="90" cy="48" r="1.2" opacity="0.8"/>
+    <circle cx="160" cy="90" r="0.8" opacity="0.5"/>
+    <circle cx="430" cy="54" r="1.1" opacity="0.7"/>
+    <circle cx="520" cy="110" r="0.7" opacity="0.45"/>
+    <circle cx="690" cy="40" r="1.3" opacity="0.75"/>
+    <circle cx="760" cy="96" r="0.8" opacity="0.5"/>
+    <circle cx="880" cy="58" r="1" opacity="0.65"/>
+    <circle cx="1040" cy="36" r="1.2" opacity="0.8"/>
+    <circle cx="1120" cy="100" r="0.8" opacity="0.5"/>
+    <circle cx="980" cy="130" r="0.7" opacity="0.4"/>
+  </g>
+
+  <g mask="url(#crescent)">
+    <rect width="1200" height="630" fill="url(#gold)"/>
+  </g>
+  <circle cx="250" cy="210" r="150" fill="#E4BE6A" opacity="0.08" filter="url(#soft)"/>
+
+  <!-- distant treeline -->
+  <path fill="#0A1612" d="M0 390 L0 318
+    C40 300 60 250 92 292 C120 246 150 268 168 312
+    C200 270 230 240 268 300 C300 262 330 286 352 330
+    C390 290 430 250 470 312 C510 274 548 296 570 340
+    C610 300 650 268 690 322 C730 286 770 250 812 308
+    C850 270 890 292 920 334 C960 290 1000 248 1048 306
+    C1088 272 1130 300 1200 328 L1200 400 Z"/>
+  <path fill="#10241C" d="M0 430 L0 360
+    C50 340 80 312 120 350 C160 318 190 300 230 356
+    C280 322 320 348 360 390 C410 350 450 320 500 372
+    C550 340 600 360 640 400 C700 358 750 330 810 378
+    C860 346 910 368 960 408 C1020 370 1080 340 1140 384
+    L1200 372 L1200 450 Z"/>
+
+  <!-- horizon mist -->
+  <ellipse cx="640" cy="430" rx="620" ry="46" fill="#1C4A34" opacity="0.35"/>
+
+  <!-- megaliths -->
+  <g>
+    <path fill="#121E18" d="M118 470 L146 318 L188 332 L196 478 Z"/>
+    <ellipse cx="164" cy="328" rx="36" ry="16" fill="#2A6A42"/>
+    <ellipse cx="160" cy="324" rx="22" ry="8" fill="#3E8A56" opacity="0.8"/>
+    <path fill="#101A15" d="M70 500 L92 390 L128 404 L140 508 Z"/>
+    <ellipse cx="112" cy="398" rx="28" ry="12" fill="#245C3A"/>
+
+    <path fill="#121E18" d="M1048 490 L1078 340 L1132 356 L1148 498 Z"/>
+    <ellipse cx="1104" cy="348" rx="40" ry="16" fill="#2A6A42"/>
+    <ellipse cx="1100" cy="344" rx="24" ry="8" fill="#3E8A56" opacity="0.75"/>
+    <path fill="#101A15" d="M978 510 L1004 410 L1044 422 L1056 516 Z"/>
+    <ellipse cx="1024" cy="416" rx="26" ry="11" fill="#245C3A"/>
+  </g>
+
+  <!-- ground -->
+  <path fill="#0E1C16" d="M0 470 C200 440 420 455 600 468 C820 482 1000 450 1200 478 L1200 630 L0 630 Z"/>
+  <rect x="0" y="470" width="1200" height="160" filter="url(#moss)" opacity="0.55"/>
+
+  <!-- moss mounds -->
+  <ellipse cx="150" cy="545" rx="150" ry="48" fill="#163226"/>
+  <ellipse cx="150" cy="530" rx="110" ry="26" fill="#1E4A34"/>
+  <ellipse cx="210" cy="522" rx="40" ry="12" fill="#2F6B46" opacity="0.7"/>
+
+  <ellipse cx="1040" cy="555" rx="170" ry="50" fill="#142E22"/>
+  <ellipse cx="1060" cy="538" rx="120" ry="28" fill="#1C4632"/>
+  <ellipse cx="1000" cy="530" rx="36" ry="12" fill="#2C6844" opacity="0.65"/>
+
+  <!-- the march: stepping stones -->
+  <g>
+    <ellipse cx="620" cy="590" rx="168" ry="26" fill="#1A2A22"/>
+    <ellipse cx="620" cy="582" rx="140" ry="14" fill="#24543A"/>
+    <ellipse cx="612" cy="548" rx="112" ry="18" fill="#18261E"/>
+    <ellipse cx="612" cy="542" rx="92" ry="10" fill="#1F4A34"/>
+    <ellipse cx="606" cy="516" rx="74" ry="13" fill="#16241C"/>
+    <ellipse cx="606" cy="512" rx="58" ry="7" fill="#1C4430"/>
+    <ellipse cx="602" cy="494" rx="46" ry="9" fill="#142018"/>
+    <ellipse cx="602" cy="491" rx="34" ry="5" fill="#1A3C2C"/>
+  </g>
+
+  <!-- ember kin: crescent wisp, not a creature mascot -->
+  <g>
+    <ellipse cx="1008" cy="492" rx="70" ry="48" fill="#FF5416" opacity="0.18" filter="url(#soft)"/>
+    <g mask="url(#kinC)">
+      <rect width="1200" height="630" fill="url(#gold)"/>
+    </g>
+    <circle cx="1024" cy="478" r="16" fill="#FF5416"/>
+    <circle cx="1024" cy="478" r="7" fill="#FFE6B0"/>
+    <circle cx="1024" cy="478" r="28" fill="none" stroke="#FF5416" stroke-opacity="0.35" stroke-width="2"/>
+    <path d="M980 500 C990 530 1004 548 1016 560" fill="none" stroke="#E4BE6A" stroke-opacity="0.45" stroke-width="2"/>
+    <path d="M1048 496 C1064 522 1060 546 1044 562" fill="none" stroke="#E4BE6A" stroke-opacity="0.3" stroke-width="1.5"/>
+  </g>
+
+  <!-- firefly embers along the path -->
+  <g>
+    <circle cx="560" cy="500" r="2.2" fill="#FF5416"/>
+    <circle cx="640" cy="470" r="1.6" fill="#FFE6B0"/>
+    <circle cx="700" cy="530" r="2" fill="#FF5416" opacity="0.85"/>
+    <circle cx="860" cy="510" r="1.5" fill="#E4BE6A"/>
+    <circle cx="470" cy="540" r="1.4" fill="#FF5416" opacity="0.7"/>
+  </g>
+
+  <rect width="1200" height="630" fill="url(#titleVeil)"/>
+  <rect width="1200" height="630" fill="url(#vignette)"/>
+
+  <!-- thin cover frame -->
+  <rect x="22" y="22" width="1156" height="586" fill="none" stroke="#E4BE6A" stroke-opacity="0.35" stroke-width="1.25"/>
+  <rect x="28" y="28" width="1144" height="574" fill="none" stroke="#E4BE6A" stroke-opacity="0.15" stroke-width="1"/>
+</svg>
+<div class="lockup">
+  <h1>VELORA</h1>
+  <div class="rule"></div>
+  <div class="sub">Hollow March</div>
+</div>
+</body>
+</html>

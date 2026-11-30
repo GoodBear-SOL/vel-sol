@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Velora",
+      "hasCanvas": false,
+      "bodyTextLen": 1258,
+      "bodyTextHash": "a4a2afabd31585f05655c273ceba6874498a581a79203181da06a48380adc4d5",
+      "bodyTextPrefix": "Velora Home Play Exchange Kin Boards Profile HOLLOW MARCH Velora",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Velora",
+      "hasCanvas": false,
+      "bodyTextLen": 1258,
+      "bodyTextHash": "a4a2afabd31585f05655c273ceba6874498a581a79203181da06a48380adc4d5",
+      "bodyTextPrefix": "Velora Home Play Exchange Kin Boards Profile HOLLOW MARCH Velora",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
